@@ -1,0 +1,7 @@
+torch>=2.3
+numpy
+tokenizers>=0.15
+regex
+datasets>=2.18
+matplotlib
+pytest
